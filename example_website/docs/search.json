@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Avery Rivers",
+    "section": "",
+    "text": "I am a PhD student in the Knight Campus graduate program at the University of Oregon, where I study how mechanical cues from the extracellular matrix shape gene expression in the vertebrate gut. I work mostly in R and Python, and everything on this site - including the site itself - is built from plain-text Quarto documents kept under version control."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Avery Rivers",
+    "section": "Education",
+    "text": "Education\nPhD, Bioengineering (in progress) University of Oregon | 2024 - present\nBS, Biology Somewhere State University | 2020 - 2024"
+  },
+  {
+    "objectID": "index.html#interests",
+    "href": "index.html#interests",
+    "title": "Avery Rivers",
+    "section": "Interests",
+    "text": "Interests\nMechanobiology · host-microbe interactions · single-cell genomics · reproducible research"
+  }
+]

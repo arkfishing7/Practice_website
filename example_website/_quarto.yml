@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Avery Rivers"
+  description: "PhD student in bioengineering, University of Oregon"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - research.qmd
+      - publications.qmd
+      - cv.qmd
+    right:
+      - icon: github
+        href: https://github.com/your-username
+      - icon: envelope
+        href: mailto:arivers@uoregon.edu
+  page-footer:
+    left: "© 2026 Avery Rivers"
+    right: "Made with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme: flatly
+    css: styles.css
+    toc: true
