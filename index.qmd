@@ -17,22 +17,17 @@ about:
 toc: false
 ---
 
-I am a PhD student in the [Knight Campus graduate
-program](https://accelerate.uoregon.edu) at the University of Oregon,
-where I study how mechanical cues from the extracellular matrix shape
-gene expression in the vertebrate gut. I work mostly in R and Python,
-and everything on this site - including the site itself - is built from
+I am a PhD student in the Biology Institute of Ecology and Evolution (IE2) at the University of Oregon. I am interested in using fish as a model to study evolutionary genetics. I work mostly in R and Python, and everything on this site - including the site itself - is built from
 plain-text Quarto documents kept under version control.
 
 ## Education
 
-**PhD, Bioengineering** (in progress)
-University of Oregon | 2024 - present
+**PhD, Biology** (in progress)
+University of Oregon | 2026 - present
 
 **BS, Biology**
-Somewhere State University | 2020 - 2024
+University of California, Santa Cruz | 2022 - 2025
 
 ## Interests
 
-Mechanobiology · host-microbe interactions · single-cell genomics ·
-reproducible research
+Evolution · genetics · single-cell genomics · ichthyology
