@@ -1,19 +1,19 @@
 ---
-title: "Avery Rivers"
+title: "Alexandria Kaplan"
 about:
   template: trestles
-  image: images/avatar.svg
+  image: images/IMG_2301.jpeg
   image-shape: round
   links:
     - icon: github
       text: GitHub
-      href: https://github.com/your-username
+      href: https://github.com/arkfishing7
     - icon: mortarboard-fill
       text: Google Scholar
       href: https://scholar.google.com
     - icon: envelope
       text: Email
-      href: mailto:arivers@uoregon.edu
+      href: mailto:akapla@uoregon.edu
 toc: false
 ---
 
