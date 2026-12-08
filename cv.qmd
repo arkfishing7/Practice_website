@@ -11,18 +11,18 @@ whole CV as this page. Linking a PDF looks like:
 
 | Year | Degree |
 |------|-----------------------------------------------------------|
-| 2024- | PhD, Bioengineering, University of Oregon |
-| 2020-2024 | BS, Biology, Somewhere State University, *summa cum laude* |
+| 2026- | PhD, Biology, University of Oregon |
+| 2022-2025 | BS, Biology, University of California, Santa Cruz , *cum laude* |
 
 ## Honors and awards
 
-- Knight Campus Graduate Fellowship (2025)
-- Lorem Ipsum Undergraduate Research Award (2023)
+- Member, Chi Alpha Sigma (2025-present)
+- UC Santa Cruz Undergraduate Deans’ Scholarship (2022)
+- College Scholars Program (2022)
 
 ## Teaching
 
-- Graduate teaching assistant, Foundations of Bioengineering (2025)
-- Peer tutor, introductory biology (2022-2024)
+- Learning support servies tutor, introductory biology (2024-2025)
 
 ## Skills
 
