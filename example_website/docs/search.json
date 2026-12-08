@@ -1,5 +1,40 @@
 [
   {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
+    "section": "",
+    "text": "Two common patterns: keep a short web version here and link a full PDF (kept in this folder and linked with ordinary Markdown), or maintain the whole CV as this page. Linking a PDF looks like: [Download full CV (PDF)](files/rivers_cv.pdf)"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "CV",
+    "section": "Education",
+    "text": "Education\n\n\n\n\n\n\n\nYear\nDegree\n\n\n\n\n2024-\nPhD, Bioengineering, University of Oregon\n\n\n2020-2024\nBS, Biology, Somewhere State University, summa cum laude"
+  },
+  {
+    "objectID": "cv.html#honors-and-awards",
+    "href": "cv.html#honors-and-awards",
+    "title": "CV",
+    "section": "Honors and awards",
+    "text": "Honors and awards\n\nKnight Campus Graduate Fellowship (2025)\nLorem Ipsum Undergraduate Research Award (2023)"
+  },
+  {
+    "objectID": "cv.html#teaching",
+    "href": "cv.html#teaching",
+    "title": "CV",
+    "section": "Teaching",
+    "text": "Teaching\n\nGraduate teaching assistant, Foundations of Bioengineering (2025)\nPeer tutor, introductory biology (2022-2024)"
+  },
+  {
+    "objectID": "cv.html#skills",
+    "href": "cv.html#skills",
+    "title": "CV",
+    "section": "Skills",
+    "text": "Skills\nR (tidyverse), Python (pandas, scanpy), Unix/bash, Git and GitHub, high-performance computing (SLURM), Quarto"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Avery Rivers",
@@ -19,5 +54,61 @@
     "title": "Avery Rivers",
     "section": "Interests",
     "text": "Interests\nMechanobiology · host-microbe interactions · single-cell genomics · reproducible research"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "A page per major interest works well; so does one page with a section per project, as here. Write for a smart non-specialist - a rotation student, a program officer, a future committee member."
+  },
+  {
+    "objectID": "research.html#matrix-stiffness-and-gut-gene-expression",
+    "href": "research.html#matrix-stiffness-and-gut-gene-expression",
+    "title": "Research",
+    "section": "Matrix stiffness and gut gene expression",
+    "text": "Matrix stiffness and gut gene expression\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. I culture gut organoids on hydrogels spanning physiological stiffness and measure the transcriptional response with single-cell RNA-seq."
+  },
+  {
+    "objectID": "research.html#host-microbiota-interactions-in-stickleback",
+    "href": "research.html#host-microbiota-interactions-in-stickleback",
+    "title": "Research",
+    "section": "Host-microbiota interactions in stickleback",
+    "text": "Host-microbiota interactions in stickleback\nUt enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Working with the threespine stickleback model, I ask how host genotype filters the gut’s response to microbial colonization."
+  },
+  {
+    "objectID": "research.html#methods-development",
+    "href": "research.html#methods-development",
+    "title": "Research",
+    "section": "Methods development",
+    "text": "Methods development\nDuis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore. Analysis pipelines in R and Python, documented in Quarto and shared on GitHub so every figure can be regenerated from raw data."
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "List newest first. Bold your own name so readers find you in the author list, and link a DOI, a PDF, and the code repository when they exist - that is FAIR practice applied to your own work."
+  },
+  {
+    "objectID": "publications.html#preprints",
+    "href": "publications.html#preprints",
+    "title": "Publications",
+    "section": "Preprints",
+    "text": "Preprints\nRivers, A. J., Chen, J. T. & Alvarez, M. K. Matrix stiffness tunes microbiota-dependent gene expression in the vertebrate gut. bioRxiv (2026). doi:10.1101/2026.01.00.000000 · code"
+  },
+  {
+    "objectID": "publications.html#peer-reviewed",
+    "href": "publications.html#peer-reviewed",
+    "title": "Publications",
+    "section": "Peer-reviewed",
+    "text": "Peer-reviewed\nChen, J. T., Rivers, A. J. & Alvarez, M. K. A lorem ipsum method for dolor sit amet. Journal of Placeholder Biology 12, 345-358 (2025). doi:10.0000/jpb.2025.00000"
+  },
+  {
+    "objectID": "publications.html#presentations",
+    "href": "publications.html#presentations",
+    "title": "Publications",
+    "section": "Presentations",
+    "text": "Presentations\nRivers, A. J. Stiffness-dependent transcription in gut organoids. Poster, BMES Annual Meeting, Orlando, FL (2026)."
   }
 ]
